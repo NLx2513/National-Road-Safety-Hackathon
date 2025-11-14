@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Takeaways - Road Safety Infrastructure Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Geometric background elements */
+        .geometric-top-right {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 140px;
+            height: 140px;
+            background: #E63946;
+            clip-path: polygon(0 0, 100% 0, 100% 100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .geometric-bottom-left {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 160px;
+            height: 160px;
+            background: #06A77D;
+            clip-path: polygon(100% 0, 100% 100%, 0 100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        /* Header */
+        .header {
+            position: relative;
+            z-index: 2;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        
+        /* Content */
+        .content {
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .takeaways {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-bottom: 15px;
+            flex: 1;
+        }
+        
+        .takeaway {
+            text-align: left;
+            padding: 16px;
+            background: #F8F8F8;
+            border-left: 4px solid #06A77D;
+            position: relative;
+        }
+        
+        .takeaway:nth-child(2n) {
+            border-left-color: #E63946;
+        }
+        
+        .takeaway-number {
+            position: absolute;
+            left: -35px;
+            top: 10px;
+            font-size: 24px;
+            font-weight: 800;
+            color: #E63946;
+            opacity: 0.3;
+        }
+        
+        .takeaway:nth-child(2n) .takeaway-number {
+            color: #06A77D;
+        }
+        
+        .takeaway-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 7px;
+        }
+        
+        .takeaway-text {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.5;
+        }
+        
+        .closing {
+            font-size: 12px;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 16px;
+            background: #F0F0F0;
+            border-left: 4px solid #E63946;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .closing strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+        
+        .cta {
+            font-size: 13px;
+            font-weight: 700;
+            color: #06A77D;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <!-- Geometric background elements -->
+        <div class="geometric-top-right"></div>
+        <div class="geometric-bottom-left"></div>
+        
+        <!-- Header -->
+        <div class="header">
+            <h1 class="title">Key Takeaways: Four Core Principles for Road Safety Success</h1>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <div class="takeaways">
+                <div class="takeaway">
+                    <div class="takeaway-number">1</div>
+                    <div class="takeaway-title">Scientific Foundation</div>
+                    <div class="takeaway-text">Crash Modification Factors provide a scientifically-validated basis for comparing infrastructure improvements across diverse elements.</div>
+                </div>
+                
+                <div class="takeaway">
+                    <div class="takeaway-number">2</div>
+                    <div class="takeaway-title">Hidden Opportunities</div>
+                    <div class="takeaway-text">Systematic analysis reveals high-impact, cost-effective interventions often overlooked in traditional planning approaches.</div>
+                </div>
+                
+                <div class="takeaway">
+                    <div class="takeaway-number">3</div>
+                    <div class="takeaway-title">Stakeholder Engagement</div>
+                    <div class="takeaway-text">Interactive visualization enables stakeholders to explore scenarios and make informed decisions with confidence and transparency.</div>
+                </div>
+                
+                <div class="takeaway">
+                    <div class="takeaway-number">4</div>
+                    <div class="takeaway-title">Budget Optimization</div>
+                    <div class="takeaway-text">Data-driven approaches maximize safety outcomes within realistic budget constraints and implementation timelines.</div>
+                </div>
+            </div>
+            
+            <div class="closing">
+                <p>
+                    Our solution demonstrates the power of <strong>AI and data science</strong> in addressing real-world road safety challenges. We welcome your questions, feedback, and interest in collaborating to bring this tool to transportation agencies worldwide.
+                </p>
+                <p class="cta">Thank You</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

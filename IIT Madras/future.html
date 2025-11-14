@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Capabilities - Framework Ready for Deployment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 25px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 35px;
+        }
+        
+        .left-column {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .column-header {
+            font-size: 14px;
+            font-weight: 800;
+            color: #FFFFFF;
+            padding: 12px 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            position: relative;
+            background: #06A77D;
+        }
+        
+        .column-header::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .items-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        
+        .item {
+            padding: 14px;
+            background: #F8F8F8;
+            border-left: 3px solid #06A77D;
+            position: relative;
+        }
+        
+        .item-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .item-description {
+            font-size: 12px;
+            color: #2D2D2D;
+            line-height: 1.5;
+        }
+        
+        .item-icon {
+            width: 8px;
+            height: 8px;
+            background: #06A77D;
+            border-radius: 50%;
+            position: absolute;
+            left: -6px;
+            top: 18px;
+        }
+        
+        /* Right Column */
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        
+        .capability-summary {
+            background: #F8F8F8;
+            border-left: 4px solid #06A77D;
+            padding: 18px;
+            margin-bottom: 18px;
+        }
+        
+        .summary-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        
+        .summary-text {
+            font-size: 12px;
+            color: #2D2D2D;
+            line-height: 1.6;
+        }
+        
+        .readiness-box {
+            background: #F0F0F0;
+            border-left: 4px solid #E63946;
+            padding: 16px;
+            margin-bottom: 18px;
+        }
+        
+        .readiness-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        
+        .readiness-text {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.6;
+        }
+        
+        .metrics {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        
+        .metric-card {
+            background: #F8F8F8;
+            border-left: 3px solid #06A77D;
+            padding: 12px;
+        }
+        
+        .metric-value {
+            font-size: 18px;
+            font-weight: 800;
+            color: #06A77D;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        
+        .metric-label {
+            font-size: 10px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .transition-note {
+            font-size: 11px;
+            color: #2D2D2D;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #E0E0E0;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Current Capabilities: Framework Ready for Deployment</h1>
+            <p class="subtitle">Immediate Deployment Features</p>
+        </div>
+        
+        <div class="content">
+            <!-- Left Column: Current Capabilities -->
+            <div class="left-column">
+                <div class="column-header">Current Capabilities</div>
+                
+                <div class="items-container">
+                    <div class="item">
+                        <div class="item-icon"></div>
+                        <div class="item-title">Six Infrastructure Elements</div>
+                        <div class="item-description">Comprehensive analysis of pavement, markings, guardrails, lighting, signage, and intersection design</div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="item-icon"></div>
+                        <div class="item-title">CMF-Based Analysis</div>
+                        <div class="item-description">Uses FHWA and iRAP validated methodologies for crash modification factors</div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="item-icon"></div>
+                        <div class="item-title">Network Processing</div>
+                        <div class="item-description">Analyzes road networks with varying complexity and mixed conditions</div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="item-icon"></div>
+                        <div class="item-title">Prioritized Recommendations</div>
+                        <div class="item-description">Generates cost-effective improvement recommendations within budget constraints</div>
+                    </div>
+                    
+                    <div class="item">
+                        <div class="item-icon"></div>
+                        <div class="item-title">Interactive Dashboard</div>
+                        <div class="item-description">Real-time visualization of analysis results and scenario exploration</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Column: Summary and Metrics -->
+            <div class="right-column">
+                <div class="capability-summary">
+                    <div class="summary-title">Ready for Immediate Deployment</div>
+                    <div class="summary-text">
+                        The solution is ready for immediate deployment by transportation agencies. It requires minimal data inputs and produces actionable recommendations within minutes.
+                    </div>
+                </div>
+                
+                <div class="readiness-box">
+                    <div class="readiness-title">Deployment Requirements</div>
+                    <div class="readiness-text">
+                        <strong>Minimal Data Inputs:</strong> Road network inventory and current condition assessments only
+                    </div>
+                </div>
+                
+                <div class="metrics">
+                    <div class="metric-card">
+                        <div class="metric-value">6</div>
+                        <div class="metric-label">Infrastructure Elements</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">200+</div>
+                        <div class="metric-label">Road Segments</div>
+                    </div>
+                </div>
+                
+                <div class="transition-note">
+                    Future enhancements and deployment pathways detailed on next slide.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

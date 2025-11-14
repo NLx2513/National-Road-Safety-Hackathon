@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Results - Crash Reduction and Cost-Effectiveness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 25px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 20px;
+        }
+        
+        .result-section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section-title {
+            font-size: 13px;
+            font-weight: 800;
+            color: #FFFFFF;
+            background: #06A77D;
+            padding: 12px 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 14px;
+            position: relative;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .metric-item {
+            margin-bottom: 15px;
+            padding: 13px;
+            background: #F8F8F8;
+            border-left: 3px solid #06A77D;
+        }
+        
+        .metric-value {
+            font-size: 22px;
+            font-weight: 800;
+            color: #06A77D;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+        
+        .metric-label {
+            font-size: 11px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+        
+        .metric-description {
+            font-size: 12px;
+            color: #2D2D2D;
+            line-height: 1.4;
+        }
+        
+        /* Bar chart for crash reduction */
+        .bar-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 8px;
+        }
+        
+        .bar-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .bar-label {
+            font-size: 10px;
+            color: #1A1A1A;
+            font-weight: 600;
+            width: 65px;
+            text-align: right;
+        }
+        
+        .bar {
+            height: 16px;
+            background: #06A77D;
+            position: relative;
+            min-width: 40px;
+        }
+        
+        .bar.bar-1 { width: 180px; }
+        .bar.bar-2 { width: 162px; }
+        .bar.bar-3 { width: 135px; }
+        .bar.bar-4 { width: 72px; }
+        .bar.bar-5 { width: 90px; }
+        .bar.bar-6 { width: 108px; }
+        
+        .bar-value {
+            font-size: 10px;
+            color: #1A1A1A;
+            font-weight: 700;
+            margin-left: 6px;
+            min-width: 45px;
+        }
+        
+        .transition {
+            font-size: 12px;
+            color: #2D2D2D;
+            padding: 15px;
+            background: #F0F0F0;
+            border-left: 4px solid #E63946;
+            line-height: 1.5;
+        }
+        
+        .transition strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Key Results: Crash Reduction Potential and Cost-Effectiveness</h1>
+            <p class="subtitle">Comparative Analysis Results</p>
+        </div>
+        
+        <div class="content">
+            <!-- Column 1: Crash Reduction Potential -->
+            <div class="result-section">
+                <div class="section-title">Crash Reduction Potential</div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">20%</div>
+                    <div class="metric-label">Street Lighting</div>
+                    <div class="metric-description">Most impactful intervention at $95k/km</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">18%</div>
+                    <div class="metric-label">Intersection Design</div>
+                    <div class="metric-description">Requires substantial investment ($250k/km)</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">15%</div>
+                    <div class="metric-label">Pavement Quality</div>
+                    <div class="metric-description">Moderate cost at $150k/km</div>
+                </div>
+                
+                <div class="bar-chart">
+                    <div class="bar-item">
+                        <div class="bar-label">Lighting</div>
+                        <div class="bar bar-1"></div>
+                        <div class="bar-value">20%</div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label">Intersection</div>
+                        <div class="bar bar-2"></div>
+                        <div class="bar-value">18%</div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label">Pavement</div>
+                        <div class="bar bar-3"></div>
+                        <div class="bar-value">15%</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Column 2: Cost-Effectiveness -->
+            <div class="result-section">
+                <div class="section-title">Cost-Effectiveness Analysis</div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">$8k</div>
+                    <div class="metric-label">Lane Markings</div>
+                    <div class="metric-description">Exceptional value: 12% reduction</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">$12k</div>
+                    <div class="metric-label">Signage</div>
+                    <div class="metric-description">Quick-win: 10% reduction, 1 month</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">$120k</div>
+                    <div class="metric-label">Guardrails</div>
+                    <div class="metric-description">Moderate cost: 8% reduction</div>
+                </div>
+                
+                <div class="bar-chart">
+                    <div class="bar-item">
+                        <div class="bar-label">Markings</div>
+                        <div class="bar bar-4"></div>
+                        <div class="bar-value">$8k</div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label">Signage</div>
+                        <div class="bar bar-5"></div>
+                        <div class="bar-value">$12k</div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label">Guardrails</div>
+                        <div class="bar bar-6"></div>
+                        <div class="bar-value">$120k</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="transition">
+            <strong>Key Insight:</strong> Lane markings and signage emerge as exceptional value interventions, delivering significant crash reduction (12-10%) at minimal cost ($8k-$12k per km). The next slide details network-level impact analysis and prioritized recommendations within budget constraints.
+        </div>
+    </div>
+</body>
+</html>

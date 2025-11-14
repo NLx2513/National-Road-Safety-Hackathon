@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Road Safety Infrastructure Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Geometric background elements */
+        .geometric-top-left {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 150px;
+            height: 150px;
+            background: #06A77D;
+            clip-path: polygon(100% 0, 100% 100%, 0 100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .geometric-bottom-right {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 200px;
+            height: 200px;
+            background: #E63946;
+            clip-path: polygon(0 0, 100% 0, 0 100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .geometric-accent {
+            position: absolute;
+            left: 50%;
+            top: 40px;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 5px;
+            background: linear-gradient(90deg, #06A77D 0%, #E63946 100%);
+            z-index: 1;
+        }
+        
+        /* Main content */
+        .content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 850px;
+        }
+        
+        .title {
+            font-size: 44px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            font-weight: 600;
+            color: #06A77D;
+            margin-bottom: 28px;
+            letter-spacing: 0.5px;
+        }
+        
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #E63946;
+            margin: 0 auto 28px;
+        }
+        
+        .message {
+            font-size: 15px;
+            color: #2D2D2D;
+            line-height: 1.7;
+            margin-bottom: 28px;
+            max-width: 800px;
+        }
+        
+        .message strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+        
+        .transition {
+            font-size: 13px;
+            color: #2D2D2D;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #E0E0E0;
+        }
+        
+        .transition strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+        
+        .cta {
+            font-size: 15px;
+            font-weight: 700;
+            color: #06A77D;
+            margin-top: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <!-- Geometric background elements -->
+        <div class="geometric-top-left"></div>
+        <div class="geometric-bottom-right"></div>
+        <div class="geometric-accent"></div>
+        
+        <!-- Main content -->
+        <div class="content">
+            <h1 class="title">Building Safer Roads Through Data-Driven Decision Making</h1>
+            <p class="subtitle">Questions and Discussion</p>
+            <div class="divider"></div>
+            
+            <div class="message">
+                We believe that <strong>systematic comparative analysis</strong> of road infrastructure elements, grounded in scientific methodology and supported by interactive visualization, can transform how transportation agencies invest in road safety. By providing clear, quantified insights into the safety impact and cost-effectiveness of different improvements, we empower decision-makers to allocate limited resources where they will <strong>save the most lives</strong>.
+            </div>
+            
+            <div class="transition">
+                <p>
+                    Our solution demonstrates the power of <strong>AI and data science</strong> in addressing real-world road safety challenges. We welcome your questions, feedback, and interest in collaborating to bring this tool to transportation agencies worldwide.
+                </p>
+                <p class="cta">Key Takeaways on Next Slide</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

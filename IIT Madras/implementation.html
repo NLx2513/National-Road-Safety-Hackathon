@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Implementation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 20px;
+            border-bottom: 3px solid #E63946;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+        
+        .left-section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .components-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            flex: 1;
+        }
+        
+        .component {
+            background: #F8F8F8;
+            border-left: 5px solid #06A77D;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .component.accent {
+            border-left-color: #E63946;
+        }
+        
+        .component-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            gap: 12px;
+        }
+        
+        .component-icon {
+            width: 32px;
+            height: 32px;
+            background: #06A77D;
+            flex-shrink: 0;
+        }
+        
+        .component.accent .component-icon {
+            background: #E63946;
+        }
+        
+        .component-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .component-description {
+            font-size: 12px;
+            color: #2D2D2D;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+        
+        .component-features {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        
+        .feature {
+            font-size: 11px;
+            color: #2D2D2D;
+            padding-left: 16px;
+            position: relative;
+            line-height: 1.3;
+        }
+        
+        .feature::before {
+            content: '▪';
+            position: absolute;
+            left: 0;
+            color: #06A77D;
+            font-weight: bold;
+        }
+        
+        .component.accent .feature::before {
+            color: #E63946;
+        }
+        
+        .right-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        
+        .screenshot-box {
+            background: #F0F0F0;
+            border: 2px solid #E0E0E0;
+            padding: 12px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .screenshot-box img {
+            width: 100%;
+            height: auto;
+            max-height: 320px;
+            object-fit: contain;
+        }
+        
+        .screenshot-label {
+            font-size: 10px;
+            color: #2D2D2D;
+            margin-top: 8px;
+            text-align: center;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .metrics-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #E0E0E0;
+        }
+        
+        .metric {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .metric-value {
+            font-size: 16px;
+            font-weight: 800;
+            color: #E63946;
+            line-height: 1;
+        }
+        
+        .metric-label {
+            font-size: 10px;
+            color: #2D2D2D;
+            font-weight: 600;
+            margin-top: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Data-Driven Architecture for Real-Time Analysis</h1>
+            <p class="subtitle">Three Core Components: Engine, Dashboard, Data Model</p>
+        </div>
+        
+        <div class="content">
+            <!-- Left Section: Components -->
+            <div class="left-section">
+                <div class="components-grid">
+                    <!-- Python Analysis Engine -->
+                    <div class="component">
+                        <div class="component-header">
+                            <div class="component-icon"></div>
+                            <div class="component-title">Python Analysis Engine</div>
+                        </div>
+                        <div class="component-description">
+                            Robust backend system implementing comparative analysis algorithm and crash reduction metrics
+                        </div>
+                        <div class="component-features">
+                            <div class="feature">Processes road network data with CMF methodology</div>
+                            <div class="feature">Calculates crash reduction metrics automatically</div>
+                            <div class="feature">Optimizes budget allocation across improvements</div>
+                            <div class="feature">Generates prioritized recommendations</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Interactive Dashboard -->
+                    <div class="component">
+                        <div class="component-header">
+                            <div class="component-icon"></div>
+                            <div class="component-title">React-Based Dashboard</div>
+                        </div>
+                        <div class="component-description">
+                            Web interface visualizing complex safety data through intuitive charts and metrics
+                        </div>
+                        <div class="component-features">
+                            <div class="feature">Compare infrastructure elements at different conditions</div>
+                            <div class="feature">Assess entire road networks with visual analytics</div>
+                            <div class="feature">Explore cost-effectiveness ratios interactively</div>
+                            <div class="feature">Real-time scenario analysis and optimization</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Data Model -->
+                    <div class="component accent">
+                        <div class="component-header">
+                            <div class="component-icon"></div>
+                            <div class="component-title">Comprehensive Data Model</div>
+                        </div>
+                        <div class="component-description">
+                            Framework capturing infrastructure conditions, CMF values, costs, and timelines
+                        </div>
+                        <div class="component-features">
+                            <div class="feature">Condition assessments with confidence intervals</div>
+                            <div class="feature">CMF values with 95% confidence ranges</div>
+                            <div class="feature">Implementation costs and timeline estimates</div>
+                            <div class="feature">Evidence-based decision support with uncertainty</div>
+                        </div>
+                        
+                        <div class="metrics-row">
+                            <div class="metric">
+                                <div class="metric-value">200+</div>
+                                <div class="metric-label">Road Segments</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">6</div>
+                                <div class="metric-label">Infrastructure Elements</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Section: Screenshot -->
+            <div class="right-section">
+                <div class="screenshot-box">
+                    <img src="/home/ubuntu/upload/Screenshot_20251109_114046_Chrome.jpg" alt="Competition Guidelines">
+                    <div class="screenshot-label">Competition Requirements: 7-Slide Presentation</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

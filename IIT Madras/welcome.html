@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Safety Infrastructure Comparative Analysis - Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Geometric background elements */
+        .geometric-left {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 400px;
+            height: 720px;
+            background: linear-gradient(135deg, #E63946 0%, #E63946 50%, #06A77D 100%);
+            clip-path: polygon(0 0, 100% 0, 70% 100%, 0 100%);
+            z-index: 1;
+        }
+        
+        .geometric-accent {
+            position: absolute;
+            right: 100px;
+            top: 50px;
+            width: 150px;
+            height: 150px;
+            background: #06A77D;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            opacity: 0.15;
+            z-index: 0;
+        }
+        
+        .geometric-accent-2 {
+            position: absolute;
+            left: 450px;
+            bottom: 80px;
+            width: 120px;
+            height: 120px;
+            background: #E63946;
+            clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        /* Content area */
+        .content {
+            position: relative;
+            z-index: 2;
+            margin-left: 100px;
+            flex: 1;
+        }
+        
+        .title {
+            font-size: 64px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        
+        .subtitle {
+            font-size: 28px;
+            font-weight: 600;
+            color: #06A77D;
+            margin-bottom: 40px;
+            letter-spacing: 0.5px;
+        }
+        
+        .divider {
+            width: 80px;
+            height: 4px;
+            background: #E63946;
+            margin-bottom: 30px;
+        }
+        
+        .event-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 50px;
+        }
+        
+        .event-item {
+            font-size: 16px;
+            color: #2D2D2D;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .event-item::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #E63946;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        
+        .event-item.highlight {
+            color: #1A1A1A;
+            font-weight: 600;
+        }
+        
+        .event-item.highlight::before {
+            background: #06A77D;
+        }
+        
+        /* Road icon representation */
+        .road-icon {
+            position: absolute;
+            right: 60px;
+            bottom: 60px;
+            width: 120px;
+            height: 120px;
+            z-index: 2;
+        }
+        
+        .road-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <!-- Geometric background elements -->
+        <div class="geometric-left"></div>
+        <div class="geometric-accent"></div>
+        <div class="geometric-accent-2"></div>
+        
+        <!-- Main content -->
+        <div class="content">
+            <h1 class="title">Road Safety Infrastructure Comparative Analysis</h1>
+            <p class="subtitle">Leveraging AI and Data Science for Road Safety</p>
+            <div class="divider"></div>
+            
+            <div class="event-info">
+                <div class="event-item highlight">National Road Safety Hackathon 2025</div>
+                <div class="event-item">Centre of Excellence for Road Safety (CoERS), RBG Labs, IIT Madras</div>
+                <div class="event-item highlight">Theme: AI in Road Safety</div>
+                <div class="event-item">Topic: Comparative Analysis of Road Infrastructure Elements</div>
+            </div>
+        </div>
+        
+        <!-- Road icon -->
+        <div class="road-icon">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- Road -->
+                <rect x="20" y="10" width="80" height="100" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+                <!-- Lane markings -->
+                <line x1="60" y1="10" x2="60" y2="110" stroke="#E63946" stroke-width="3" stroke-dasharray="8,8"/>
+                <!-- Safety elements -->
+                <circle cx="35" cy="30" r="6" fill="#06A77D"/>
+                <circle cx="85" cy="50" r="6" fill="#06A77D"/>
+                <circle cx="35" cy="80" r="6" fill="#E63946"/>
+                <circle cx="85" cy="95" r="6" fill="#06A77D"/>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>

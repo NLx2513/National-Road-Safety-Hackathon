@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Roadmap - Scaling and Enhancement Strategy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 20px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 30px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        
+        .subtitle {
+            font-size: 13px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .column {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .column-header {
+            font-size: 13px;
+            font-weight: 800;
+            color: #FFFFFF;
+            padding: 10px 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        .column-header.future {
+            background: #FFA500;
+        }
+        
+        .column-header.deployment {
+            background: #E63946;
+        }
+        
+        .column-header::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .item {
+            margin-bottom: 12px;
+            padding: 12px;
+            background: #F8F8F8;
+            border-left: 3px solid #FFA500;
+            position: relative;
+        }
+        
+        .column.deployment .item {
+            border-left-color: #E63946;
+        }
+        
+        .item-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .item-description {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.4;
+        }
+        
+        .item-icon {
+            width: 8px;
+            height: 8px;
+            background: #FFA500;
+            border-radius: 50%;
+            position: absolute;
+            left: -6px;
+            top: 16px;
+        }
+        
+        .column.deployment .item-icon {
+            background: #E63946;
+        }
+        
+        .phase-indicator {
+            font-size: 10px;
+            color: #FFFFFF;
+            background: #FFA500;
+            padding: 3px 6px;
+            display: inline-block;
+            margin-top: 6px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .column.deployment .phase-indicator {
+            background: #E63946;
+        }
+        
+        .highlight-box {
+            grid-column: 1 / -1;
+            margin-top: 15px;
+            padding: 12px;
+            background: #F0F0F0;
+            border-left: 4px solid #06A77D;
+        }
+        
+        .highlight-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .highlight-text {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Future Roadmap: Scaling and Enhancement Strategy</h1>
+            <p class="subtitle">Continued from Implementation Roadmap</p>
+        </div>
+        
+        <div class="content">
+            <!-- Future Enhancements Column -->
+            <div class="column">
+                <div class="column-header future">Future Enhancements</div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Real Crash Data Integration</div>
+                    <div class="item-description">Site-specific CMF calibration using actual crash databases</div>
+                    <div class="phase-indicator">Phase 2</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Machine Learning Models</div>
+                    <div class="item-description">Predict optimal infrastructure combinations for specific road types</div>
+                    <div class="phase-indicator">Phase 2</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Expanded Elements</div>
+                    <div class="item-description">Include rumble strips, speed management, pedestrian infrastructure</div>
+                    <div class="phase-indicator">Phase 3</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Real-Time Monitoring</div>
+                    <div class="item-description">Track implementation progress and validate predicted improvements</div>
+                    <div class="phase-indicator">Phase 3</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">API Integration</div>
+                    <div class="item-description">Connect with traffic management and planning systems</div>
+                    <div class="phase-indicator">Phase 3</div>
+                </div>
+            </div>
+            
+            <!-- Deployment Pathways Column -->
+            <div class="column deployment">
+                <div class="column-header deployment">Deployment Pathways</div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Transportation Agencies</div>
+                    <div class="item-description">Direct adoption for road network planning and budget allocation</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Municipal Governments</div>
+                    <div class="item-description">City-level infrastructure planning and safety improvement programs</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Road Safety Organizations</div>
+                    <div class="item-description">Support for research, advocacy, and policy development</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Minimal Data Requirements</div>
+                    <div class="item-description">Road inventory and condition assessments only</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-icon"></div>
+                    <div class="item-title">Rapid Implementation</div>
+                    <div class="item-description">Actionable recommendations generated within minutes</div>
+                </div>
+            </div>
+            
+            <!-- Highlight Box -->
+            <div class="highlight-box">
+                <div class="highlight-title">Deployment Advantage: Ready for Immediate Adoption</div>
+                <div class="highlight-text">The solution requires minimal data inputs (road network inventory and current condition assessments) and produces actionable recommendations within minutes, enabling rapid decision-making for road safety improvements across diverse organizational contexts.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network-Level Impact and Prioritized Recommendations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 25px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 12px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+        }
+        
+        .left-section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section-title {
+            font-size: 13px;
+            font-weight: 800;
+            color: #FFFFFF;
+            background: #E63946;
+            padding: 12px 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .metric-item {
+            margin-bottom: 14px;
+            padding: 14px;
+            background: #F8F8F8;
+            border-left: 3px solid #E63946;
+        }
+        
+        .metric-value {
+            font-size: 22px;
+            font-weight: 800;
+            color: #E63946;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+        
+        .metric-label {
+            font-size: 11px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+        
+        .metric-description {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.4;
+        }
+        
+        .right-section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .rec-header {
+            font-size: 13px;
+            font-weight: 800;
+            color: #FFFFFF;
+            background: #1A1A1A;
+            padding: 12px 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        
+        .rec-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            margin-bottom: 15px;
+        }
+        
+        .rec-item {
+            padding: 14px;
+            background: #F8F8F8;
+            border-left: 4px solid #06A77D;
+            position: relative;
+        }
+        
+        .rec-item.priority-2 {
+            border-left-color: #FFA500;
+        }
+        
+        .rec-priority {
+            font-size: 10px;
+            font-weight: 800;
+            color: #FFFFFF;
+            background: #06A77D;
+            padding: 3px 7px;
+            display: inline-block;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .rec-item.priority-2 .rec-priority {
+            background: #FFA500;
+        }
+        
+        .rec-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 7px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .rec-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        .rec-detail {
+            font-size: 10px;
+            color: #2D2D2D;
+            line-height: 1.4;
+        }
+        
+        .rec-detail-value {
+            font-weight: 700;
+            color: #1A1A1A;
+        }
+        
+        .network-summary {
+            padding: 12px;
+            background: #F0F0F0;
+            border-left: 4px solid #E63946;
+        }
+        
+        .summary-title {
+            font-size: 11px;
+            font-weight: 700;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+        
+        .summary-text {
+            font-size: 11px;
+            color: #2D2D2D;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Network-Level Impact and Prioritized Recommendations</h1>
+            <p class="subtitle">Continued from Comparative Analysis Results</p>
+        </div>
+        
+        <div class="content">
+            <!-- Left Section: Network-Level Impact -->
+            <div class="left-section">
+                <div class="section-title">Network-Level Impact</div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">200 km</div>
+                    <div class="metric-label">Sample Network</div>
+                    <div class="metric-description">Mixed condition road segments</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">188.9</div>
+                    <div class="metric-label">Annual Crashes</div>
+                    <div class="metric-description">Estimated baseline crashes/year</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">6.4</div>
+                    <div class="metric-label">Crashes Prevented</div>
+                    <div class="metric-description">Within $500k budget annually</div>
+                </div>
+                
+                <div class="metric-item">
+                    <div class="metric-value">3.4%</div>
+                    <div class="metric-label">Network Reduction</div>
+                    <div class="metric-description">Total crash reduction potential</div>
+                </div>
+            </div>
+            
+            <!-- Right Section: Recommendations -->
+            <div class="right-section">
+                <div class="rec-header">Prioritized Recommendations ($500k Budget)</div>
+                
+                <div class="rec-grid">
+                    <div class="rec-item priority-1">
+                        <div class="rec-priority">Priority 1</div>
+                        <div class="rec-title">Lane Markings Improvement</div>
+                        <div class="rec-details">
+                            <div class="rec-detail"><span class="rec-detail-value">30 km</span> improvements</div>
+                            <div class="rec-detail"><span class="rec-detail-value">$240k</span> cost</div>
+                            <div class="rec-detail"><span class="rec-detail-value">3.6</span> crashes prevented</div>
+                            <div class="rec-detail"><span class="rec-detail-value">1 month</span> timeline</div>
+                        </div>
+                    </div>
+                    
+                    <div class="rec-item priority-2">
+                        <div class="rec-priority">Priority 2</div>
+                        <div class="rec-title">Signage Improvement</div>
+                        <div class="rec-details">
+                            <div class="rec-detail"><span class="rec-detail-value">35 km</span> improvements</div>
+                            <div class="rec-detail"><span class="rec-detail-value">$210k</span> cost</div>
+                            <div class="rec-detail"><span class="rec-detail-value">2.8</span> crashes prevented</div>
+                            <div class="rec-detail"><span class="rec-detail-value">1 month</span> timeline</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="network-summary">
+                    <div class="summary-title">Budget Allocation Summary</div>
+                    <div class="summary-text">
+                        <strong>Total Allocated:</strong> $450,000 of $500,000 | <strong>Remaining:</strong> $50,000 | <strong>Crashes Prevented:</strong> 6.4/year | <strong>Timeline:</strong> 1-2 months
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

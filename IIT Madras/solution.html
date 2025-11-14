@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution - CMF Framework</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            position: relative;
+        }
+        
+        .header {
+            margin-bottom: 30px;
+            border-bottom: 3px solid #06A77D;
+            padding-bottom: 15px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #1A1A1A;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #2D2D2D;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .intro-text {
+            font-size: 14px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        
+        .intro-text strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+        
+        .elements-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            flex: 1;
+        }
+        
+        .element-card {
+            background: #F8F8F8;
+            border-top: 4px solid #06A77D;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .element-card.accent {
+            border-top-color: #E63946;
+        }
+        
+        .element-icon {
+            width: 40px;
+            height: 40px;
+            background: #06A77D;
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        .element-card.accent .element-icon {
+            background: #E63946;
+        }
+        
+        .element-name {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .cmf-range {
+            font-size: 12px;
+            color: #2D2D2D;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        
+        .cmf-range strong {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+        
+        .conditions {
+            display: flex;
+            gap: 6px;
+            margin-top: 10px;
+        }
+        
+        .condition {
+            flex: 1;
+            height: 6px;
+            background: #E8E8E8;
+            position: relative;
+        }
+        
+        .condition.good {
+            background: #06A77D;
+        }
+        
+        .condition.fair {
+            background: #FFA500;
+        }
+        
+        .condition.poor {
+            background: #E63946;
+        }
+        
+        .condition-label {
+            font-size: 9px;
+            color: #2D2D2D;
+            font-weight: 600;
+            margin-top: 4px;
+            display: inline-block;
+            width: 32%;
+        }
+        
+        .footer-note {
+            font-size: 12px;
+            color: #2D2D2D;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #E0E0E0;
+            font-style: italic;
+        }
+        
+        .footer-note strong {
+            color: #1A1A1A;
+            font-weight: 700;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1 class="title">Comparative Analysis Framework Using Crash Modification Factors</h1>
+            <p class="subtitle">CMF-Based Infrastructure Element Comparison</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro-text">
+                We developed a comprehensive solution leveraging <strong>Crash Modification Factors (CMF)</strong>, scientifically-validated multipliers used by transportation agencies worldwide to estimate the safety impact of infrastructure improvements. Our tool enables comparative analysis across six critical infrastructure elements.
+            </div>
+            
+            <div class="elements-grid">
+                <!-- Pavement Quality -->
+                <div class="element-card">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Pavement Quality</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.85 - 1.35</div>
+                    <div class="cmf-range">Surface condition, friction, wear</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+                
+                <!-- Lane Markings -->
+                <div class="element-card">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Lane Markings</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.88 - 1.28</div>
+                    <div class="cmf-range">Visibility & reflectivity</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+                
+                <!-- Guardrails -->
+                <div class="element-card accent">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Guardrails</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.92 - 1.22</div>
+                    <div class="cmf-range">Barrier systems & protection</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+                
+                <!-- Street Lighting -->
+                <div class="element-card">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Street Lighting</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.80 - 1.45</div>
+                    <div class="cmf-range">Illumination & visibility</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+                
+                <!-- Signage -->
+                <div class="element-card">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Signage</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.90 - 1.18</div>
+                    <div class="cmf-range">Clarity & visibility</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+                
+                <!-- Intersection Design -->
+                <div class="element-card accent">
+                    <div class="element-icon"></div>
+                    <div class="element-name">Intersection Design</div>
+                    <div class="cmf-range"><strong>CMF Range:</strong> 0.82 - 1.40</div>
+                    <div class="cmf-range">Signals, roundabouts, geometry</div>
+                    <div class="conditions">
+                        <div class="condition good"></div>
+                        <div class="condition fair"></div>
+                        <div class="condition poor"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-note">
+                <strong>CMF Interpretation:</strong> Values below 1.0 indicate crash reduction potential. For example, a CMF of 0.8 means 20% fewer crashes are expected compared to baseline conditions.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
